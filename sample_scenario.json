@@ -1,0 +1,111 @@
+{
+  "billing_period": {
+    "period_name": "November 2026",
+    "total_days": 30,
+    "currency_symbol": "$",
+    "total_apartment_rent": "2400.00",
+    "rent_split_method": "equal",
+    "rent_paid_by_tenant_id": "t1"
+  },
+  "tenants": [
+    {
+      "id": "t1",
+      "name": "Alice Walker",
+      "email": "alice@example.com",
+      "room_name": "Master Bedroom",
+      "room_sqft": 220.0,
+      "days_stayed": 30
+    },
+    {
+      "id": "t2",
+      "name": "Bob Martinez",
+      "email": "bob@example.com",
+      "room_name": "Bedroom 2",
+      "room_sqft": 160.0,
+      "days_stayed": 30
+    },
+    {
+      "id": "t3",
+      "name": "Charlie Chen",
+      "email": "charlie@example.com",
+      "room_name": "Bedroom 3",
+      "room_sqft": 140.0,
+      "days_stayed": 30
+    },
+    {
+      "id": "t4",
+      "name": "Diana Prince",
+      "email": "diana@example.com",
+      "room_name": "Bedroom 4",
+      "room_sqft": 130.0,
+      "days_stayed": 18
+    }
+  ],
+  "utilities": [
+    {
+      "id": "u1",
+      "name": "City Power & Electricity",
+      "utility_type": "electricity",
+      "amount": "92.00",
+      "previous_reading": 4120.0,
+      "current_reading": 4600.0,
+      "rate_per_unit": "0.15",
+      "fixed_charge": "20.00",
+      "paid_by_tenant_id": "t2",
+      "prorate_by_days": true
+    },
+    {
+      "id": "u2",
+      "name": "Water & Sewage",
+      "utility_type": "water",
+      "amount": "46.00",
+      "paid_by_tenant_id": "t3",
+      "prorate_by_days": true
+    },
+    {
+      "id": "u3",
+      "name": "High-Speed Fiber Internet",
+      "utility_type": "internet",
+      "amount": "70.00",
+      "paid_by_tenant_id": "t1",
+      "prorate_by_days": false
+    },
+    {
+      "id": "u4",
+      "name": "Apartment Maid & Cleaning",
+      "utility_type": "maid_cleaning",
+      "amount": "120.00",
+      "paid_by_tenant_id": "t4",
+      "prorate_by_days": false
+    }
+  ],
+  "shared_expenses": [
+    {
+      "id": "e1",
+      "description": "Costco Bulk Groceries",
+      "amount": "185.50",
+      "paid_by_tenant_id": "t1",
+      "category": "Groceries",
+      "split_method": "equal",
+      "participant_ids": ["t1", "t2", "t3", "t4"]
+    },
+    {
+      "id": "e2",
+      "description": "House Cleaning Detergents",
+      "amount": "38.80",
+      "paid_by_tenant_id": "t2",
+      "category": "Supplies",
+      "split_method": "equal",
+      "participant_ids": ["t1", "t2", "t3", "t4"]
+    },
+    {
+      "id": "e3",
+      "description": "Shared Air Fryer",
+      "amount": "89.97",
+      "paid_by_tenant_id": "t3",
+      "category": "Kitchen",
+      "split_method": "equal",
+      "participant_ids": ["t1", "t2", "t3"]
+    }
+  ]
+}

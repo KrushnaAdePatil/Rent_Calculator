@@ -1,6 +1,6 @@
-import streamlit as st
+﻿"""Streamlit entry point for deployments targeting streamlit_app.py."""
 
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+import runpy
+from pathlib import Path
+
+runpy.run_path(str(Path(__file__).with_name("app.py")), run_name="__main__")
